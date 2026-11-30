@@ -110,7 +110,7 @@
     "lint:jsr": "deno publish --dry-run --allow-dirty"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "esbuild": "0.28.2",
     "jsdom": "^31.0.1",
     "playwright-core": "^1.65.1",
