@@ -110,11 +110,11 @@
     "lint:jsr": "deno publish --dry-run --allow-dirty"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "esbuild": "0.28.2",
-    "jsdom": "^31.0.1",
-    "playwright-core": "^1.65.2",
-    "prettier": "^3.10.2",
+    "jsdom": "^31.3.0",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3",
     "qunit": "^3.0.0",
     "qunitx-cli": "^0.42.0",
     "typescript": "^7.0.2"
